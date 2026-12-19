@@ -1,0 +1,3 @@
+numpy>=1.26
+# Optional, only for src/torch_model.py (not required to run train.py):
+# torch
